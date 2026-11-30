@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript</title>
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <h1>Primera presentación de JS</h1>
+
+</body>
+</html>
+
+<script>
+
+    const nombre = prompt("¿Como te llamas?");
+    const año_nacimiento = parseInt(prompt("¿En que año naciste?"));
+    const ciudad = prompt("¿De que ciudad sos?");
+
+    const añoactual = new Date().getFullYear();
+    let edad =añoactual - año_nacimiento;
+
+    alert(`Hola ${nombre}, tenes ${edad} años y sos de ${ciudad}`);
+
+</script>
